@@ -218,6 +218,7 @@ browse curated lists on GitHub.*
 * [Google Primer](https://www.yourprimer.com/) - *Bite-sized lessons to better your business.*
 
 ## Others
+* [Resource Planet](https://resources.packscena.com/) - A Chinese-language index of learning and creative materials, with previews and cloud-share links; access conditions vary.
 * [Grow with Google](https://grow.google/) - *Free training, tools, and events to help you grow your skills, career, or business.*
 * [Classroomies](https://www.classroomies.com/) - *Watch & discuss pre-recorded Startup & CS lectures from Stanford together, in real-time.*
 * [Where is Sci-Hub?](https://whereisscihub.herokuapp.com/) - Tells you where Sci-Hub is hosted right now. 
