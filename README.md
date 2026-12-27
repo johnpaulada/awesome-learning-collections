@@ -241,3 +241,4 @@ browse curated lists on GitHub.*
 * [Physics Travel Guide](https://physicstravelguide.com/) - *The Physics Travel Guide is a tool that makes learning physics easier.*
 * [Awesome Checklist Checklist](https://github.com/huyingjie/Checklist-Checklist) - *A Curated List of Checklists.*
 * [Mind Expanding Books](https://github.com/hackerkid/Mind-Expanding-Books) - *Books that will blow your mind.*
+* [Scivra](https://scivra.com) - 122 interactive 3D science labs (physics, chemistry, biology) for high-school students in the browser, 11 languages; 3 labs free without login, freemium ($7.99/mo).
